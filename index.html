@@ -401,12 +401,12 @@ python CtrlFromBernoulli.py
 
 <script>
 /* ───── Video de YouTube: pega aquí el ID (lo que va después de v= en el enlace) ───── */
-const YOUTUBE_ID = "";
+const YOUTUBE_ID = "LLpfSOdLhwc";
 
 (function(){
   const box = document.getElementById('videoBox');
   if (YOUTUBE_ID) {
-    box.innerHTML = '<iframe src="https://youtu.be/LLpfSOdLhwc' + YOUTUBE_ID +
+    box.innerHTML = '<iframe src="https://youtu.be/' + YOUTUBE_ID +
       '" title="Video del proyecto" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>';
   } else {
     box.innerHTML = '<div class="ph"><svg width="56" height="40" viewBox="0 0 56 40"><rect width="56" height="40" rx="10" fill="#2b3a5c"/><path d="M22 12 L38 20 L22 28Z" fill="#8a97b3"/></svg>Aquí va el video. Edita <b>YOUTUBE_ID</b> al final del archivo.</div>';
